@@ -16,3 +16,11 @@ class RateLimitError(WhatsAppError):
 
 class ContactNotFoundError(WhatsAppError):
     """Raised when the target phone number is not registered on WhatsApp."""
+
+#NEW
+
+class InvalidPayloadError(WhatsAppError):
+    """Raised when the webhook payload is malformed."""
+
+class MessageNotFoundError(WhatsAppError):
+    """Raised when the message is  not found."""
